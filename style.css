@@ -1,0 +1,365 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+
+}
+body{
+  background-color:rgb(41, 5, 41);
+}
+.navbar-brand{
+    color:rgb(208, 130, 184);
+    font-size: 2rem;
+}
+.navbar-brand:hover{
+    margin-right: 10px;
+    margin-left: 10px;
+    color: black;
+    text-transform: uppercase;
+}
+.nav-link{
+    margin-right: 40px;
+    margin-left: 10px;
+    color:bisque;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-left: 30px;
+
+
+}
+.nav-link:hover{
+    color:rgb(63, 15, 63)
+}
+.search{
+    height: 40px;
+    width: 80%;
+    border-radius: 60px;
+    outline: none;
+    margin-right:-45px;
+    border: 2px solid rgb(208, 130, 184);
+}
+.btn0{
+    height: 40px;
+    width: 40%;
+    outline: none;
+    border: none;
+    background-color: rgb(208, 130, 184);
+    color: #fff;
+    border-radius: 60px;
+    font-weight: 700;
+
+}
+
+.carousel-inner {
+  height: 500px; /* Adjust this value as needed */
+}
+
+.carousel-item img {
+  height:600px;
+  width: 100%;
+  object-fit: cover;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+}
+.carousel-item{
+    height: 400px;
+    position: relative;
+}
+.carousel-item {
+  position: relative;
+}
+
+.carousel-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 600px;
+  background: rgba(0, 0, 0, 0.4); /* Dark transparent overlay */
+  z-index: 1; /* Keep it behind the text */
+}
+
+.carousel-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.carousel-caption {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2; /* Ensure text is above overlay */
+  color: #fff !important; /* Bright white text */
+}
+
+.card {
+  height: 500px;
+  background-color:rgb(41, 5, 41) ;
+  color: antiquewhite;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  position: relative;
+ 
+}
+
+
+.card:hover{
+  transform: scale(1.05);
+  transition: transform 0.2s ease-in-out;
+  background-color:antiquewhite; 
+  color:rgb(41, 5, 41) ;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.card img {
+  height: 250px; /* or any value you want */
+  object-fit: cover;
+}
+
+
+.logo{font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+.btn{
+    background-color: rgb(208, 130, 184);
+    color:black;
+}
+.btn.btn-primary {
+  --width: 140px;
+  --height: 40px;
+  --tooltip-height: 35px;
+  --tooltip-width: 100px;
+  --gap-between-tooltip-to-button: 18px;
+  --button-color: #222;
+  --tooltip-color: #fff;
+
+  width: var(--width);
+  height: var(--height);
+  background: var(--button-color) !important;
+  position: relative;
+  text-align: center;
+  border-radius: 0.45em;
+  font-family: "Arial";
+  transition: background 0.3s;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+/* Tooltip */
+.btn.btn-primary::before {
+  position: absolute;
+  content: 'Add to Cart';
+  width: var(--tooltip-width);
+  height: var(--tooltip-height);
+  background-color: #555;
+  font-size: 0.9rem;
+  color: #fff;
+  border-radius: .25em;
+  line-height: var(--tooltip-height);
+  bottom: calc(var(--height) + var(--gap-between-tooltip-to-button) + 10px);
+  left: calc(50% - var(--tooltip-width) / 2);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s;
+}
+
+.btn.btn-primary::after {
+  position: absolute;
+  content: '';
+  width: 0;
+  height: 0;
+  border: 10px solid transparent;
+  border-top-color: #555;
+  left: calc(50% - 10px);
+  bottom: calc(100% + var(--gap-between-tooltip-to-button) - 10px);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s;
+}
+
+/* Text & Icon Animations */
+.btn.btn-primary .text {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: top 0.5s;
+}
+
+.btn.btn-primary .icon {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 100%;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: top 0.5s;
+  color: #fff;
+}
+
+.btn.btn-primary .icon i {
+  font-size: 1.2rem;
+}
+
+/* Hover States */
+.btn.btn-primary:hover {
+  background: #222 !important;
+}
+
+.btn.btn-primary:hover .text {
+  top: -100%;
+}
+
+.btn.btn-primary:hover .icon {
+  top: 0;
+}
+
+.btn.btn-primary:hover::before,
+.btn.btn-primary:hover::after {
+  opacity: 1;
+  visibility: visible;
+}
+
+.btn.btn-primary:hover::after {
+  bottom: calc(var(--height) + var(--gap-between-tooltip-to-button) - 20px);
+}
+
+.btn.btn-primary:hover::before {
+  bottom: calc(var(--height) + var(--gap-between-tooltip-to-button));
+}
+
+.btn{
+   display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  color: transparent;
+  text-transform: uppercase;
+  border: 0.1vw solid rgb(50, 50, 50);
+  box-shadow:
+    0 0 0.5vw black,
+    0 0 0.5vw 0.1vw transparent,
+    0vw 0 2vw -0.5vw black,
+    0vw 0 2vw -0.5vw black,
+    0 -1vw 1vw -1vw transparent inset;
+  padding: 0.4vw 0.55vw;
+  width: 8vw;
+  height: 2vw;
+  border-radius: 0.2vw;
+  cursor: pointer;
+  text-shadow: 0.05vw 0 0 white;
+  font-size: 0.8vw;
+  position: relative;
+  overflow: hidden;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.8);
+  font-family: arial;
+  letter-spacing: 0.2vw;
+  -webkit-transition: 0.5s;
+  transition: 0.5s;
+}
+
+btn:after {
+  content: "Back";
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  color: transparent;
+  text-shadow: 1.8vw 1.8vw 1.2vw white;
+  text-transform: uppercase;
+  font-size: 0.8vw;
+  letter-spacing: 5.2vw;
+  -webkit-transition: 0.5s;
+  transition: 0.5s;
+}
+
+#btn:hover:after,
+#btn:focus:after {
+  letter-spacing: 0.28vw;
+  text-shadow: 0.08vw 0vw 0 white;
+}
+
+#btn:before {
+  content: "Back";
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+  color: transparent;
+  text-shadow: 1.8vw -2vw 1.2vw white;
+  text-transform: uppercase;
+  font-size: 0.8vw;
+  letter-spacing: 5.2vw;
+  -webkit-transition: 0.8s;
+  transition: 0.8s;
+}
+
+#btn:hover:before,
+.btn:focus:before {
+  letter-spacing: 0.28vw;
+  text-shadow: 0.08vw 0vw 0.08vw white;
+}
+
+#btn:hover,
+
+#btn:focus {
+  box-shadow:
+    0 0 2vw black,
+    0 0 1.2vw 0.1vw black,
+    4vw 0 2vw -0.5vw rgb(255, 0, 105),
+    -4vw 0 2vw -0.5vw rgb(255, 0, 105),
+    0 -1vw 1vw -1vw rgb(255, 0, 105) inset;
+  -webkit-transform: scale(1.15, 1.15);
+  transform: scale(1.15, 1.15);
+  background: rgba(0, 0, 0, 0.2);
+  font-size: 1.25vw;
+  letter-spacing: 1.28vw;
+  padding: 0.4vw 1vw;
+  text-shadow: 0 0 2vw white;
+  border-bottom: 0.1vw solid rgb(255, 0, 105);
+}
+
+
+
+
